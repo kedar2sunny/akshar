@@ -1,0 +1,11 @@
+uharfbuzz
+freetype-py
+pillow
+numpy
+reportlab
+fpdf2
+matplotlib
+opencv-python-headless
+cairosvg
+weasyprint
+fonttools

@@ -1,0 +1,12 @@
+{
+  "name": "Bengali",
+  "script": "Bengali",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "বাংলা", "aksharas": ["বাং", "লা"]},
+    {"text": "বিশ্ব", "aksharas": ["বি", "শ্ব"]},
+    {"text": "ক্ষমা", "aksharas": ["ক্ষ", "মা"]},
+    {"text": "স্ত্রী", "aksharas": ["স্ত্রী"]},
+    {"text": "অ্যাপ", "aksharas": ["অ্যা", "প"]}
+  ]
+}

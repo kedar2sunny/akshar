@@ -1,0 +1,11 @@
+{
+  "name": "Kannada",
+  "script": "Kannada",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "ಕನ್ನಡ", "aksharas": ["ಕ", "ನ್ನ", "ಡ"]},
+    {"text": "ಕ್ಷಮಿಸಿ", "aksharas": ["ಕ್ಷ", "ಮಿ", "ಸಿ"]},
+    {"text": "ಸ್ತ್ರೀ", "aksharas": ["ಸ್ತ್ರೀ"]},
+    {"text": "ವಿದ್ಯಾರ್ಥಿ", "aksharas": ["ವಿ", "ದ್ಯಾ", "ರ್ಥಿ"]}
+  ]
+}

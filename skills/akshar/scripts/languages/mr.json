@@ -1,0 +1,12 @@
+{
+  "name": "Marathi",
+  "script": "Devanagari",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "मराठी", "aksharas": ["म", "रा", "ठी"]},
+    {"text": "महाराष्ट्र", "aksharas": ["म", "हा", "रा", "ष्ट्र"]},
+    {"text": "शाळा", "aksharas": ["शा", "ळा"]},
+    {"text": "ज्ञान", "aksharas": ["ज्ञा", "न"]},
+    {"text": "स्त्री", "aksharas": ["स्त्री"]}
+  ]
+}

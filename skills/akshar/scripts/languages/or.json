@@ -1,0 +1,11 @@
+{
+  "name": "Odia",
+  "script": "Odia",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "ଓଡ଼ିଆ", "aksharas": ["ଓ", "ଡ଼ି", "ଆ"]},
+    {"text": "ସ୍ତ୍ରୀ", "aksharas": ["ସ୍ତ୍ରୀ"]},
+    {"text": "କ୍ଷମା", "aksharas": ["କ୍ଷ", "ମା"]},
+    {"text": "ବିଦ୍ୟା", "aksharas": ["ବି", "ଦ୍ୟା"]}
+  ]
+}

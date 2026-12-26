@@ -1,0 +1,9 @@
+{
+  "name": "akshar",
+  "version": "0.1.0",
+  "description": "Stops Hindi and other Indian-language text from breaking in images, PDFs, videos and web pages",
+  "author": { "name": "kedar2sunny" },
+  "repository": "https://github.com/kedar2sunny/akshar",
+  "license": "MIT",
+  "keywords": ["hindi", "indic", "devanagari", "fonts", "pdf", "captions"]
+}

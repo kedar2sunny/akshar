@@ -1,0 +1,13 @@
+{
+  "name": "Hindi",
+  "script": "Devanagari",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "हिन्दी", "aksharas": ["हि", "न्दी"]},
+    {"text": "क्षत्रिय", "aksharas": ["क्ष", "त्रि", "य"]},
+    {"text": "विद्यार्थी", "aksharas": ["वि", "द्या", "र्थी"]},
+    {"text": "श्री", "aksharas": ["श्री"]},
+    {"text": "कृपया", "aksharas": ["कृ", "प", "या"]},
+    {"text": "ज़्यादा", "aksharas": ["ज़्या", "दा"]}
+  ]
+}

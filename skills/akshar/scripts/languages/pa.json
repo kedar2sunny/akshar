@@ -1,0 +1,11 @@
+{
+  "name": "Punjabi",
+  "script": "Gurmukhi",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "ਪੰਜਾਬੀ", "aksharas": ["ਪੰ", "ਜਾ", "ਬੀ"]},
+    {"text": "ਪ੍ਰੇਮ", "aksharas": ["ਪ੍ਰੇ", "ਮ"]},
+    {"text": "ਪੜ੍ਹੋ", "aksharas": ["ਪ", "ੜ੍ਹੋ"]},
+    {"text": "ਸਿੱਖਿਆ", "aksharas": ["ਸਿੱ", "ਖਿ", "ਆ"]}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Gujarati",
+  "script": "Gujarati",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "ગુજરાતી", "aksharas": ["ગુ", "જ", "રા", "તી"]},
+    {"text": "ક્ષમા", "aksharas": ["ક્ષ", "મા"]},
+    {"text": "વિદ્યાર્થી", "aksharas": ["વિ", "દ્યા", "ર્થી"]},
+    {"text": "શ્રી", "aksharas": ["શ્રી"]}
+  ]
+}

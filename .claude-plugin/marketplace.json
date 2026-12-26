@@ -1,0 +1,12 @@
+{
+  "name": "akshar",
+  "description": "Correct Indian-language text in anything Claude makes",
+  "owner": { "name": "kedar2sunny" },
+  "plugins": [
+    {
+      "name": "akshar",
+      "source": "./",
+      "description": "Stops Hindi and other Indian-language text from breaking in images, PDFs, videos and web pages"
+    }
+  ]
+}

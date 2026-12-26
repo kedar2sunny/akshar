@@ -1,0 +1,12 @@
+{
+  "name": "Tamil",
+  "script": "Tamil",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "தமிழ்", "aksharas": ["த", "மி", "ழ்"]},
+    {"text": "ஸ்ரீ", "aksharas": ["ஸ்ரீ"]},
+    {"text": "பக்கம்", "aksharas": ["ப", "க்", "க", "ம்"]},
+    {"text": "கொடு", "aksharas": ["கொ", "டு"]},
+    {"text": "லக்ஷ்மி", "aksharas": ["ல", "க்ஷ்", "மி"]}
+  ]
+}

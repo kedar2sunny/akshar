@@ -1,0 +1,11 @@
+{
+  "name": "Malayalam",
+  "script": "Malayalam",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "മലയാളം", "aksharas": ["മ", "ല", "യാ", "ളം"]},
+    {"text": "സ്ത്രീ", "aksharas": ["സ്ത്രീ"]},
+    {"text": "ക്ഷമ", "aksharas": ["ക്ഷ", "മ"]},
+    {"text": "വിദ്യാർത്ഥി", "aksharas": ["വി", "ദ്യാ", "ർ", "ത്ഥി"]}
+  ]
+}

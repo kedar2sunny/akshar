@@ -1,0 +1,11 @@
+{
+  "name": "Telugu",
+  "script": "Telugu",
+  "checked_by_native_reader": false,
+  "words": [
+    {"text": "తెలుగు", "aksharas": ["తె", "లు", "గు"]},
+    {"text": "స్త్రీ", "aksharas": ["స్త్రీ"]},
+    {"text": "క్షమించండి", "aksharas": ["క్ష", "మిం", "చం", "డి"]},
+    {"text": "విద్యార్థి", "aksharas": ["వి", "ద్యా", "ర్థి"]}
+  ]
+}
